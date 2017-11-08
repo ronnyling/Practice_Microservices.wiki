@@ -16,23 +16,23 @@ Instructions - requires mySQL db and deploy both Practice_MicroservicesContd & P
 //SQL query to add sales transaction
 ***
 `INSERT INTO `db_example`.`sales_record` (`transaction_no`, `sales_person`, `transaction_amt`, `transaction_name`) VALUES ('1', 'ronny', '10888', 'sold a kidney');`
->http://localhost:8080/rankingProfile/task2/{eg.ronny}
+> http://localhost:8080/rankingProfile/task2/{eg.ronny}
 
 
-##Task 3 - Use a POST to register new user
+## Task 3 - Use a POST to register new user
 ***
 //added user ronny with location singapore
 //check using get http://localhost:8080/rankingProfile/task1.1/singapore
 ***
-http://localhost:8080/rankingProfile/task3?eID=5&fName=first&lName=last&gender=apachehelicopter&age=44&email=hacked@gmail.com&jobTitle=Hacker&careerLvl=jobless&location=singapore
+> http://localhost:8080/rankingProfile/task3?eID=5&fName=first&lName=last&gender=apachehelicopter&age=44&email=hacked@gmail.com&jobTitle=Hacker&careerLvl=jobless&location=singapore
 
 
-##Task 4 - Use a PUT to update user location
+## Task 4 - Use a PUT to update user location
 ***
 //body indicates changing user ronny of eid 5 location from singapore to new location
 //check using http://localhost:8080/rankingProfile/task1.1/new location
 ***
-http://localhost:8080/rankingProfile/task4?eID=5
+> http://localhost:8080/rankingProfile/task4?eID=5
 
 > {	
 > 	"eID":5,
@@ -46,9 +46,9 @@ http://localhost:8080/rankingProfile/task4?eID=5
 > 	"location":"new location"
 > }
 
-##Task 5 - Use a DELETE to deregister user
+## Task 5 - Use a DELETE to deregister user
 ***
 //delete user with eid 5
 ***
->http://localhost:8080/rankingProfile/task5?eID=5
+> http://localhost:8080/rankingProfile/task5?eID=5
 
